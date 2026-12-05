@@ -15,6 +15,9 @@ var current_voice_player: AudioStreamPlayer
 var player_in_range := false
 var dialogue_active   := false
 
+# Duración del "bip" de voz por línea (el audio completo es muy largo)
+const BLIP_DURACION := 0.12
+
 func _ready():
 	add_to_group("npc")
 	print("Este NPC pertenece a:", get_groups())
@@ -103,17 +106,23 @@ func _on_dialogue_line(line) -> void:
 	# así que se lee la propiedad .character directamente.
 	var personaje = line.character
 
-	# Elige el audio según quién habla
+	# Elige el audio según quién habla (con un poco de variación de tono)
 	match personaje:
 		"Juan":
 			current_voice_player.stream = juan_voice
+			current_voice_player.pitch_scale = randf_range(0.9, 1.0)
 		"Max":
 			current_voice_player.stream = max_voice
+			current_voice_player.pitch_scale = randf_range(1.0, 1.1)
 		_:
 			return  # si es otro, no suena nada
 
-	# ¡Reproduce la voz justo al mostrar la línea!
+	# Reproduce un "bip" corto: suena un instante y se corta, en vez de
+	# reproducir toda la pista de voz (que es muy larga).
 	current_voice_player.play()
+	await get_tree().create_timer(BLIP_DURACION).timeout
+	if current_voice_player.playing:
+		current_voice_player.stop()
 
 
 func toggle_interaction_prompt(enable: bool):
