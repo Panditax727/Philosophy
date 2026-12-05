@@ -39,9 +39,8 @@ func _physics_process(_delta: float) -> void:
 
 	# 5. Interacción con NPC
 	if nearest_npc and Input.is_action_just_pressed("E"):
-		DialogueManager.show_dialogue_balloon(COMIENZO, "Comienzo")
+		# El NPC se encarga de abrir el diálogo (antes se abría dos veces).
 		nearest_npc.talk()
-		print("Hay un NPC en el area")
 		return
 
 func _update_animation(dir: Vector2) -> void:
