@@ -51,7 +51,7 @@ func talk():
 
 	# 2) Conecta la señal para cada línea de diálogo
 	DialogueManager.connect(
-		"dialogue_line",
+		"got_dialogue",
 		Callable(self, "_on_dialogue_line"),
 		CONNECT_DEFERRED
 	)
@@ -67,8 +67,8 @@ func talk():
 	# 5) Limpieza: detén audio y desconecta señal
 	if current_voice_player.playing:
 		current_voice_player.stop()
-	if DialogueManager.is_connected("dialogue_line", Callable(self, "_on_dialogue_line")):
-		DialogueManager.disconnect("dialogue_line", Callable(self, "_on_dialogue_line"))
+	if DialogueManager.is_connected("got_dialogue", Callable(self, "_on_dialogue_line")):
+		DialogueManager.disconnect("got_dialogue", Callable(self, "_on_dialogue_line"))
 
 	Variables.in_dialogo = false
 
@@ -98,10 +98,10 @@ func _on_phrase_spoken(dialogue_line: Dictionary):
 
 	print("[DIÁLOGO] %s: %s" % [character, text])
 
-func _on_dialogue_line(line_dict: Dictionary) -> void:
-	# Cada vez que aparezca una línea, Godot emite esta señal:
-	# line_dict contiene keys "character" y "text"
-	var personaje = line_dict.get("character", "")
+func _on_dialogue_line(line) -> void:
+	# got_dialogue entrega un objeto DialogueLine (no un diccionario),
+	# así que se lee la propiedad .character directamente.
+	var personaje = line.character
 
 	# Elige el audio según quién habla
 	match personaje:
