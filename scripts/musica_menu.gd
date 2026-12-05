@@ -1,6 +1,6 @@
 extends AudioStreamPlayer
 
-var allowed_scenes = ["res://escenas/menu_principal.tscn", "res://escenas/Configuraciones.tscn"]
+var allowed_scenes = ["res://escenas/menu.tscn", "res://escenas/Configuraciones.tscn"]
 
 func _ready():
 	# Si ya existe un audio persistente, este sobra
@@ -8,6 +8,10 @@ func _ready():
 		queue_free()
 		return
 
+	# La música del menú va al bus "Musica" y se reproduce en bucle
+	bus = "Musica"
+	if stream and ("loop" in stream):
+		stream.set("loop", true)
 	add_to_group("persistent_audio")
 
 	# Mover al root para que sobreviva a los cambios de escena.

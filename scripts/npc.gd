@@ -34,6 +34,7 @@ func _ready():
 
 	# ——— AudioStreamPlayer ———
 	current_voice_player = AudioStreamPlayer.new()
+	current_voice_player.bus = "Efectos"   # las voces van al bus de efectos
 	add_child(current_voice_player)
 
 	# ——— Conectar señales del Area2D (sin duplicados) ———
