@@ -20,6 +20,7 @@ config/icon="uid://b3l2janh3uwhu"
 
 Variables="*res://scripts/Variables.gd"
 Ajustes="*res://scripts/ajustes.gd"
+Pausa="*res://escenas/pausa.tscn"
 DialogueManager="*res://addons/dialogue_manager/dialogue_manager.gd"
 Transicion="*res://escenas/trans.tscn"
 
