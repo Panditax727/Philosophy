@@ -14,98 +14,155 @@ script = ExtResource("1_ixyij")
 
 [node name="Panel" type="Panel" parent="."]
 layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.5
-anchor_top = 0.998
-anchor_right = 0.5
-anchor_bottom = 0.998
-offset_left = -576.0
-offset_top = -646.704
-offset_right = 576.0
-offset_bottom = 1.29596
-
-[node name="LabelConfiguraciones" type="Label" parent="Panel"]
-layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -320.0
+offset_top = -230.0
+offset_right = 320.0
+offset_bottom = 230.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 18
+
+[node name="TitleLabel" type="Label" parent="Panel/VBox"]
+layout_mode = 2
 theme_override_fonts/font = ExtResource("2_nvq2j")
 theme_override_font_sizes/font_size = 40
-text = "
-
-Configuraciones"
+text = "Configuraciones"
 horizontal_alignment = 1
 
-[node name="checkPantallaCompleta" type="CheckBox" parent="Panel"]
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -85.0
-offset_top = -124.0
-offset_right = 85.0
-offset_bottom = -100.0
-grow_horizontal = 2
-grow_vertical = 2
-scale = Vector2(2, 2)
-pivot_offset = Vector2(85, 0)
-theme_override_fonts/font = ExtResource("2_nvq2j")
-text = " Pantalla Completa"
-
-[node name="labelvolumen" type="Label" parent="Panel"]
+[node name="FilaVentana" type="HBoxContainer" parent="Panel/VBox"]
 layout_mode = 2
-offset_left = 376.0
-offset_top = 308.5
-offset_right = 500.0
-offset_bottom = 339.5
+theme_override_constants/separation = 20
+
+[node name="Label" type="Label" parent="Panel/VBox/FilaVentana"]
+custom_minimum_size = Vector2(220, 0)
+layout_mode = 2
+size_flags_vertical = 4
 theme_override_fonts/font = ExtResource("2_nvq2j")
-theme_override_font_sizes/font_size = 30
-text = "Volumen"
+theme_override_font_sizes/font_size = 24
+text = "Modo de ventana"
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Panel"]
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -56.0
-offset_top = -10.0
-offset_right = 344.0
-offset_bottom = 21.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_constants/separation = 69
-
-[node name="HSlider" type="HSlider" parent="Panel/HBoxContainer"]
+[node name="WindowOption" type="OptionButton" parent="Panel/VBox/FilaVentana"]
 layout_mode = 2
 size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_nvq2j")
+
+[node name="FilaVsync" type="HBoxContainer" parent="Panel/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Label" type="Label" parent="Panel/VBox/FilaVsync"]
+custom_minimum_size = Vector2(220, 0)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("2_nvq2j")
+theme_override_font_sizes/font_size = 24
+text = "VSync"
+
+[node name="VsyncCheck" type="CheckBox" parent="Panel/VBox/FilaVsync"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_nvq2j")
+text = "Activado"
+
+[node name="FilaMaster" type="HBoxContainer" parent="Panel/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Label" type="Label" parent="Panel/VBox/FilaMaster"]
+custom_minimum_size = Vector2(220, 0)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("2_nvq2j")
+theme_override_font_sizes/font_size = 24
+text = "Volumen general"
+
+[node name="MasterSlider" type="HSlider" parent="Panel/VBox/FilaMaster"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
 min_value = -40.0
 max_value = 0.0
-value = -10.0
+value = 0.0
 
-[node name="Label" type="Label" parent="Panel/HBoxContainer"]
+[node name="MasterValue" type="Label" parent="Panel/VBox/FilaMaster"]
+custom_minimum_size = Vector2(80, 0)
 layout_mode = 2
+size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("2_nvq2j")
+theme_override_font_sizes/font_size = 20
+text = "0 dB"
 
-[node name="Volver" type="Button" parent="Panel"]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.5
-anchor_top = 1.0
-anchor_right = 0.5
-anchor_bottom = 1.0
-offset_left = -113.0
-offset_top = -168.0
-offset_right = 114.0
-offset_bottom = -129.0
+[node name="FilaMusica" type="HBoxContainer" parent="Panel/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Label" type="Label" parent="Panel/VBox/FilaMusica"]
+custom_minimum_size = Vector2(220, 0)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("2_nvq2j")
+theme_override_font_sizes/font_size = 24
+text = "Volumen música"
+
+[node name="MusicSlider" type="HSlider" parent="Panel/VBox/FilaMusica"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+min_value = -40.0
+max_value = 0.0
+value = 0.0
+
+[node name="MusicValue" type="Label" parent="Panel/VBox/FilaMusica"]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("2_nvq2j")
+theme_override_font_sizes/font_size = 20
+text = "0 dB"
+
+[node name="FilaEfectos" type="HBoxContainer" parent="Panel/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Label" type="Label" parent="Panel/VBox/FilaEfectos"]
+custom_minimum_size = Vector2(220, 0)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("2_nvq2j")
+theme_override_font_sizes/font_size = 24
+text = "Volumen efectos"
+
+[node name="SfxSlider" type="HSlider" parent="Panel/VBox/FilaEfectos"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+min_value = -40.0
+max_value = 0.0
+value = 0.0
+
+[node name="SfxValue" type="Label" parent="Panel/VBox/FilaEfectos"]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("2_nvq2j")
+theme_override_font_sizes/font_size = 20
+text = "0 dB"
+
+[node name="Volver" type="Button" parent="Panel/VBox"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
 theme_override_fonts/font = ExtResource("2_nvq2j")
 theme_override_font_sizes/font_size = 30
 text = "Volver"
-
-[connection signal="pressed" from="Panel/checkPantallaCompleta" to="." method="_on_check_pantalla_completa_pressed"]
-[connection signal="changed" from="Panel/HBoxContainer/HSlider" to="." method="_on_h_slider_changed"]
-[connection signal="pressed" from="Panel/Volver" to="." method="_on_volver_pressed"]
