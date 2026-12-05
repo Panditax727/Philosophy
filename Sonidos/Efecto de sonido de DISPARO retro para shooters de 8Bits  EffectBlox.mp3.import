@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dnesu4n7kpnwr"
+path="res://.godot/imported/Efecto de sonido de DISPARO retro para shooters de 8Bits  EffectBlox.mp3-55b3b393e3a7d914047e0302424ac525.mp3str"
+
+[deps]
+
+source_file="res://Sonidos/Efecto de sonido de DISPARO retro para shooters de 8Bits  EffectBlox.mp3"
+dest_files=["res://.godot/imported/Efecto de sonido de DISPARO retro para shooters de 8Bits  EffectBlox.mp3-55b3b393e3a7d914047e0302424ac525.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

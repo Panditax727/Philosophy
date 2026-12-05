@@ -1,0 +1,30 @@
+[gd_scene load_steps=7 format=3 uid="uid://sa8vdhml8ln1"]
+
+[ext_resource type="PackedScene" uid="uid://cd1fhgdcuff8o" path="res://escenas/Mapa.tscn" id="1_63vwr"]
+[ext_resource type="Script" uid="uid://difaxd8k4slwi" path="res://scripts/inicio.gd" id="1_tspds"]
+[ext_resource type="AudioStream" uid="uid://0vllnrcyorhp" path="res://Sonidos/Reason nihilism (Prod. Panditax).mp3" id="2_3abqo"]
+[ext_resource type="PackedScene" uid="uid://8hog735s2eju" path="res://escenas/Player.tscn" id="2_63vwr"]
+[ext_resource type="PackedScene" uid="uid://cm5pbukk3g11a" path="res://escenas/npc.tscn" id="3_23hle"]
+[ext_resource type="PackedScene" uid="uid://coyhlxh801gfq" path="res://escenas/estatua.tscn" id="6_inusw"]
+
+[node name="Inicio" type="Node2D"]
+script = ExtResource("1_tspds")
+
+[node name="Musica de Fondo" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_3abqo")
+volume_db = -20.0
+autoplay = true
+bus = &"Gameplay"
+parameters/looping = true
+
+[node name="Mapa" parent="." instance=ExtResource("1_63vwr")]
+position = Vector2(595, 260)
+
+[node name="NPC" parent="." instance=ExtResource("3_23hle")]
+position = Vector2(983, 63)
+
+[node name="Player" parent="." instance=ExtResource("2_63vwr")]
+position = Vector2(802, 714)
+
+[node name="Estatua" parent="." instance=ExtResource("6_inusw")]
+position = Vector2(1124, 457)

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://ba603anyyqp4t"
+path="res://.godot/imported/Comienzo.dialogue-9886c91abd0f21a47caa31cf7c8d4b58.tres"
+
+[deps]
+
+source_file="res://Dialogos/Comienzo.dialogue"
+dest_files=["res://.godot/imported/Comienzo.dialogue-9886c91abd0f21a47caa31cf7c8d4b58.tres"]
+
+[params]
+
+defaults=true

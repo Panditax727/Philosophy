@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://be6om3ocwd5ej"
+path="res://.godot/imported/Death Note Opening 1 - The World 8-bit NES Remix and 16-bit SNES Remix.mp3-d6172610dae1559c1cd984eb888dcb63.mp3str"
+
+[deps]
+
+source_file="res://Sonidos/Death Note Opening 1 - The World 8-bit NES Remix and 16-bit SNES Remix.mp3"
+dest_files=["res://.godot/imported/Death Note Opening 1 - The World 8-bit NES Remix and 16-bit SNES Remix.mp3-d6172610dae1559c1cd984eb888dcb63.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

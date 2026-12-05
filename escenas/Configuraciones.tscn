@@ -1,0 +1,111 @@
+[gd_scene load_steps=3 format=3 uid="uid://c6ghmwkt1l2br"]
+
+[ext_resource type="Script" uid="uid://dgeqdymlfiumi" path="res://scripts/configuraciones.gd" id="1_ixyij"]
+[ext_resource type="FontFile" uid="uid://b1g40prpbcj41" path="res://Fuente/Minecraft.ttf" id="2_nvq2j"]
+
+[node name="Configuracion" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ixyij")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.998
+anchor_right = 0.5
+anchor_bottom = 0.998
+offset_left = -576.0
+offset_top = -646.704
+offset_right = 576.0
+offset_bottom = 1.29596
+
+[node name="LabelConfiguraciones" type="Label" parent="Panel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_nvq2j")
+theme_override_font_sizes/font_size = 40
+text = "
+
+Configuraciones"
+horizontal_alignment = 1
+
+[node name="checkPantallaCompleta" type="CheckBox" parent="Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -85.0
+offset_top = -124.0
+offset_right = 85.0
+offset_bottom = -100.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(2, 2)
+pivot_offset = Vector2(85, 0)
+theme_override_fonts/font = ExtResource("2_nvq2j")
+text = " Pantalla Completa"
+
+[node name="labelvolumen" type="Label" parent="Panel"]
+layout_mode = 2
+offset_left = 376.0
+offset_top = 308.5
+offset_right = 500.0
+offset_bottom = 339.5
+theme_override_fonts/font = ExtResource("2_nvq2j")
+theme_override_font_sizes/font_size = 30
+text = "Volumen"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -56.0
+offset_top = -10.0
+offset_right = 344.0
+offset_bottom = 21.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 69
+
+[node name="HSlider" type="HSlider" parent="Panel/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+min_value = -40.0
+max_value = 0.0
+value = -10.0
+
+[node name="Label" type="Label" parent="Panel/HBoxContainer"]
+layout_mode = 2
+
+[node name="Volver" type="Button" parent="Panel"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -113.0
+offset_top = -168.0
+offset_right = 114.0
+offset_bottom = -129.0
+theme_override_fonts/font = ExtResource("2_nvq2j")
+theme_override_font_sizes/font_size = 30
+text = "Volver"
+
+[connection signal="pressed" from="Panel/checkPantallaCompleta" to="." method="_on_check_pantalla_completa_pressed"]
+[connection signal="changed" from="Panel/HBoxContainer/HSlider" to="." method="_on_h_slider_changed"]
+[connection signal="pressed" from="Panel/Volver" to="." method="_on_volver_pressed"]

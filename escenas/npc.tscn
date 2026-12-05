@@ -1,0 +1,35 @@
+[gd_scene load_steps=6 format=3 uid="uid://cm5pbukk3g11a"]
+
+[ext_resource type="Script" uid="uid://vu2n7x11l5fc" path="res://scripts/npc.gd" id="1_l74a1"]
+[ext_resource type="Texture2D" uid="uid://or1p70lsphhb" path="res://Personajes/Juan Luis - NPC/SPRITES - JUAN LUIS VIVES.png" id="1_majj2"]
+[ext_resource type="AudioStream" uid="uid://ddulvlf80wycg" path="res://Sonidos/Juan Voice.mp3" id="3_emnu0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l74a1"]
+size = Vector2(17, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_majj2"]
+size = Vector2(14.2024, 21.823)
+
+[node name="NPC" type="CharacterBody2D"]
+scale = Vector2(6, 6)
+script = ExtResource("1_l74a1")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_majj2")
+hframes = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0.5, 4)
+shape = SubResource("RectangleShape2D_l74a1")
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+scale = Vector2(2.82476, 1.83728)
+shape = SubResource("RectangleShape2D_majj2")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_emnu0")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]

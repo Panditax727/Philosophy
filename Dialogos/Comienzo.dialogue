@@ -1,0 +1,65 @@
+import "res://Dialogos/Final.dialogue" as Final
+title: Comienzo
+
+actors:
+- Juan
+- Max
+
+---
+
+~ Comienzo
+Juan: Hola, jugador 0207.
+Max: ¿Hola? ¿Jugador 0207? ¿Qué es eso?
+Juan: Nada, olvídalo.
+Juan: Soy Juan Luis Vives y fui una persona importante.
+Max: ¿Ah sí?, ¿qué tan importante eres?
+Juan: Bueno yo nacía en el año 1492 y fui un destacado humanista Filósofo y pedagogo español del renacimiento.
+Max: ¡Genial! ¿Y cuál fue su aporte a la pedagogía, Señor?
+Juan: Una de mis principales contribuciones fue por ejemplo el enfoque Humanista fue así como dicen los lolos hoy en día fui como Batman.
+Juan: Solo que yo defendía la importancia del estudio de las humanidades como medio para formar individuos, creía que la educación se debía centrar en el desarrollo integral del ser humano, muchacho.
+Juan: Pero he contado mucho sobre mí. ¿Quién eres tú muchacho?
+Max: Bueno soy un estudiante de la carrera de trabajo social y me han pedido que hablé sobre un precursor y justo tuve la suerte de encontrarlo.
+Juan: Ya muchacho, y tú nombre ¿cuál es?
+Max: Mi nombre... bueno es "Maximiliano"
+Juan: Bueno Max, ¿te puedo decir así?
+Max: Hmm, si está bien.
+Juan: Ya Max como te iba contando yo fui como Batman...
+Max: jajajaja 
+Max: Ya señor puede seguir contándome más sobre usted.
+Juan: Bueno un resumen yo aporte una visión innovadora sobre cómo debía ser la educación, centrándome en el desarrollo integral del individuo y fomentando valores cívicos, métodos activos de enseñanza y criticando enfoques tradicionales.
+Max: ¡Wow! enserio fuiste increíble.
+Juan: Escuché que estás estudiando para ser trabajador social, ¿Sabes? Yo aporte mucho a eso.
+Max: ¿Enserio? puedes contarme para poder agregarlo a mi tarea.
+Juan: Bueno, pero no te saldrá barato son $20 mil pesos.
+Max: Pero... solo tengo $820 pesos para mi pasaje...
+Juan: No muchacho, tranquilo era solo una broma.
+Juan: Ya bueno, te contaré propuse un plan de actuación contra la pobreza en brujas, además de avances para la didáctica y sanitario de asilo.
+Max: Ohhh esto debo escribirlo y mostrárselo a mi profesora...
+Juan: [shake]JAJAJAJA[/shake]
+Max: ¿De qué se ríe?
+Juan: ¿Todo lo que te cuente se lo dirás a tu profesora?
+Max: Si, y a mis compañeros de curso.
+Juan: Ohhh, entonces debo impresionar, te tengo otro dato.
+Max: ¿Enserio? dígame más.
+Juan: Provengo de una familia judía conversa esto influyó en mi perspectiva sobre la tolerancia y la educación, además tuve interacciones con la realeza, muchacho.
+Max: ¿Enserio, como fue posible eso?
+Juan: Bueno estuve relacionado con la corte española, fui el contemporáneo de la reina Isabel I de Castilla y el rey Fernando II de Aragón.
+Juan: Aunque no trabaje directamente para ellos, mi visión y mis propuestas sobre la educación y el bienestar social llamaron la atención de estos líderes de la época.
+Max: ¿Qué? ¿Enserio tuviste relación con la reina Isabel y con el rey Fernando?
+Max: Si que fuiste importante...
+Juan: Si, también fui el consejero del duque de Brabante está relación me permitió influir en políticas educativas y sociales en la región.
+Max: ¡Wow!, ¿Y aportaste en algo más?
+Juan: ¡Si, claro que sí!
+Max: A ver, cuéntame.
+Juan: En mis obras de "Disciplins" y "Exercitatis Latinae" considero que el fin de la educación era el bienestar del hombre, también apoyaba la tesis de la educación en función de las necesidades prácticas.
+Max: Entiendo
+Juan: Y por si no fuera poco, tengo un libro.
+Max: ¡¿Queee?! ¡Háblame sobre eso, necesito esos datos!
+Juan: Como dato curioso sobre eso, "anima et Vito" ha sido citado numerosas veces, fue uno de los primeros en establecer una conexión entre cuerpo y mente.
+Juan: Algunos de estos escritos de "Descartes" están muy influenciados por mis obras. Que también fue uno de los primeros defensores del estudio del aprendizaje y la memoria.
+Max: ¡No puedo creer esto! Es mucha información.
+Juan: Así es muchachito.
+
+- Felicitaciones! 
+	=>< Final/Final
+	
